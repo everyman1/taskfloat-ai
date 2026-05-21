@@ -1,0 +1,3 @@
+# TaskFloat AI — No third-party dependencies required.
+# Uses only Python standard library (tkinter, json, datetime, os).
+# tkinter is bundled with the official Python installer for Windows.
